@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Aqui iremos fazer as imagens que alteram o tamanho, isso pode ser feito também com uma mesma imagem, fizemos com imagens diferentes para que vocês notassem visualmente-->
+    <title>Imagens dinâmicas</title>
+</head>
+<body>
+    <p>
+        Vamos fazer as imagens que mudam de tamanho conforme você diminuiu ou aumenta a tela
+    </p>
+    <!--A imagem dinâmica só funcionará com a tag picture-->
+    <picture>
+        <!--Essa é a ultima imagem, note que ela é a maior, 1000px e com a inclusão dos 50px da barra. Você pode tentar fazer sua forma de entender a imagem dinâmica com essas linhas de comando, lembre-se que isso é um comentário, não vá digitar como se fosse uma linha de comando também.-->
+        <source media="(min-width: 1050px)" srcset="imagens/g.png">
+        <!--Neste source estamos usando uma imagem de 700px, mas ali está 750px, porque a barra de rolagem da página é de 50px, e como o intuito é que a imagem já mude de tamanho antes da barra aparecer, incluímos no cálculo-->
+        <source media="(min-width: 750px)" srcset="imagens/m.png">
+        <!--Primeiro neste caso começamos com a imagem que é a menor entre todas que você tem, porque o padrão será em ordem crescente, a tag img sempre é a primeira e as source: media, sempre vai ficando em cima da img-->
+        <img src="imagens/p.png" alt="imagem pequena">
+    </picture>
+    
+</body>
+</html>

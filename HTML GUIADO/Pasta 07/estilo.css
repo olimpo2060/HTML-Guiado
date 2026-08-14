@@ -1,0 +1,14 @@
+/* Aqui está a maneira de fazer commentário no CSS, e embaixo está a regra, toda regra no CSS começa com @, e esse é o do charset "UTF-8"; para ele identificar os símbolos que você pode acabar utilizando ao digitar*/
+@charset "UTF-8";
+
+/*Vamos começar a fazer nossa estilização de pagina, tudo que for colocado aqui, modificará por lá*/
+body {
+    background-color: black;
+}
+p {
+    color: brown;
+}
+/*Aqui a baixo está a forma de usar o id da sua tag, você utiliza o # e o nome do id que você colocou*/
+#identificador {
+    color: chocolate;
+}
