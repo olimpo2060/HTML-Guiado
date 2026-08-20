@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <form action="cadastro.js" method="post">
+        <div>
+            <!--Nosso labal e input para data-->
+            <label for="iddate">Data</label>
+            <input type="date" name="date" id="iddate">
+        </div>
+        <br>
+        <div>
+            <label for="idagora">Hora:</label>
+            <!--Input do tipo time para hora-->
+            <input type="time" name="agora" id="idagora">
+        </div><br>
+        <!--Aqui é o fieldset, ele criará uma caixa envolta das tags que você escolheu envelopar, e aparecerá também uma caixa visualmente no site-->
+        <fieldset>
+            <!--O legend serve para por nome nessa caixa do fieldset-->
+            <legend>Dados não sensíveis</legend>
+            <div>
+                <!--O input do tipo month para mês e ano-->
+                <label for="idmes">Mês</label>
+                <input type="month" name="mes" id="idmes">
+            </div><br>
+            <div>
+                <label for="idnum">idade:</label>
+                <!--Essa é a tag number para você digitar ou ir acrescentando o numero pelas setas-->
+                <!--Os atibutos "min" e "max" definem qual o menor numero que será aceito e até qual número será aceito o número máximo-->
+                <!--O "value" coloca automaticamente o valor que você predefinir, isso faz sumir um placeholder caso ele tenha-->
+                <!--"step" você define de quanto em quanto número as setas vão subir ou descer-->
+                <input type="number" name="num" id="idnum" min="10" max="100" value="12" step="0.5">
+            </div>
+        </fieldset>
+        
+    </form>
+    
+</body>
+</html>

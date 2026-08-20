@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <form action="cadastro.js" method="post">
+        <div>
+            <label for="idsat">Satisfação</label>
+            <!--Input range que mostra uma barra interativa onde você movimenta do ponto 0 ao máximo, ele por padrão vem com tamanho de 0 a 100, ali eu coloquei que o "max" dele seria até 5-->
+            <input type="range" name="sat" id="idsat" max="5">
+        </div>
+        
+        <br>
+
+        <div>
+            <label for="idcor">Cor:</label>
+            <!--Input para escolher cores-->
+            <input type="color" name="cor" id="idcor">
+        </div>
+        
+        <br>
+
+        <div>
+            <label for="idarq">Currículo</label>
+            <!--Input para escolher algum arquivo para enviar, lembrando que se você quer enviar arquivos grandes, você precisa que o form esteja no method POST-->
+            <input type="file" name="arq" id="idarq">
+        </div>
+
+        <div>
+            <!--Este é o input submit para enviar o seu formulário-->
+            <input type="submit" value="Enviar">
+            <!--Este é o input reset para limpar o formulário por completo-->
+            <input type="reset" value="Limpar">
+        </div>
+    </form>
+
+    
+</body>
+</html>

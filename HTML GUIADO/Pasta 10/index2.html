@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <!--Aqui no form coloquei o autocomplete em off, isso quer dizer que ele não vai aparecer opção para completar automaticamente algo que eu já tenha digitado antes ou algum dado que ficou gravado no navegador-->
+    <form action="cadastro.js" method="post" autocomplete="off">
+        <div>
+            <label for="idsenha">Senha:</label>
+            <!--Aqui nós temos nosso input para senha e note que ele tem o "size" que define o tamanho da caixa de digitação e também o "required" que faz o preenchimento desse input ser obrigatório-->
+            <input type="password" name="senha" id="idsenha" size="15" required>
+        </div>
+        <br>
+        <div>
+            <label for="icorreio">Email:</label>
+            <!--Aqui nós temos nosso input de email que vai garantir que só email seja digitado ali. E o "placeholder" que pode ser colocado nos outros input, e faz com que fique uma mensagem de guia, que ao ser selecionado ou adicionado algo novo some logo em seguida.-->
+            <input type="email" name="correio" id="icorreio" placeholder="Digite seu e-mail">
+        </div>
+
+    </form>
+    
+</body>
+</html>

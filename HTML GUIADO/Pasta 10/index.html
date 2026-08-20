@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <!--O formulário ele começa com a tag form, você o expande para ir colocando mais tags dentro dele-->
+    <!--O atributo action ele pega o documento que seria o utilizado para receber os dados que são enviados no formulário, sem ele o formulário não funciona de verdade, mas isso tudo é na programação-->
+    <!--O method são dois POST e GET, o GET tendo uma limitação de 3000bits e o POST não tendo limitação de tamanho, lembrando que também cada um tem sua limitação com relação a amostragem de dados em tela-->
+    <form action="cadastro.js" method="post">
+        <!--Olha o div separando tudo em blocos organizados, cada um em seu quadrado ops div-->
+        <div>
+            <!--O label é o que vai indicar que o nome que você está usando pertence aquele input específico, na parte for você coloca o nome que você usou no id do input-->
+            <label for="idtexto">Nome:</label>
+            <!--Input do tipo texto, com nome e id, cada um pode funcionar diferente a depender da programação que você use, mas sempre tente usar o id-->
+            <input type="text" name="texto" id="idtexto">
+        </div>
+
+        <div>
+            <label for="isob">Sobrenome:</label>
+            <!--Aqui está mais atributos que podem ser usados dentro dos input de texto, como o minlength e o maxlength, um indica o mínimo de caracteres que se deve ter e não aceitará menos que isso, e o outro determina o máximo, até quanto o cliente poderá digitar-->
+            <input type="text" name="sob" id="isob" minlength="10" maxlength="50">
+        </div>
+    </form>
+    
+</body>
+</html>

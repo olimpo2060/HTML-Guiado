@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <form action="cadastro.js" method="post">
+        <fieldset>
+            <!--Nosso input para checkbox que é a caixa de seleção e a utilizamos quando queremos que o cliente marque mais de  uma coisa-->
+            <input type="checkbox" name="esc" id="idesc">
+            <label for="idesc">Praia</label>
+        </fieldset>
+        
+        <br>
+
+        <fieldset>
+            <legend>Roupas para</legend>
+            <!--A input RADIO ela é a de seleções únicas, onde só uma pode ser escolhida, mas ela terá um problema no início que ao selecionar, todas podem ficar marcadas-->
+            <!-- para não ter esse erro a regra do RADIO é que todos daquele grupo de seleção tenham o mesmo nome, então em "name" deixe todos eles com o mesmo nome que você colocar-->
+            <input type="radio" name="sx" id="idsx">
+            <label for="idsx">Homem</label>
+            <input type="radio" name="sx" id="idf">
+            <label for="idf">Mulher</label>
+        </fieldset>
+    </form>
+    
+</body>
+</html>

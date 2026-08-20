@@ -1,0 +1,5 @@
+@charset "UTF-8";
+/*Note que diferentemente do identificador, para se identificar uma classe no css, você utiliza o ponto, e depois o nome da classe*/
+.elementar {
+    color: darkblue;
+}

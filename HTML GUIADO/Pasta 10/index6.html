@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <form action="cadastro.js" method="post">
+        <div>
+            <label for="idest">Estados</label>
+            <!--A tag SELECT ela permite criar uma lista fechada, da qual o cliente só pode utilizar as opções dispostas ali na lista-->
+            <select name="est" id="idest">
+                <!--OPTGROUP organiza grupos de seleções e ao utilizar o atributo label você pode colocar uma legenda nesse grupo de opções-->
+                <optgroup label="Nordeste">
+                    <!--tag OPTION que serve para por opções dentro do seletor-->
+                    <option value="PE">Pernambuco</option>
+                    <option value="CE">Ceará</option>
+                    <option value="BA">Bahia</option>
+                </optgroup>
+
+                <optgroup label="Sudeste">
+                    <option value="RJ">Rio de Janeiro</option>
+                    <option value="ES">Espirito Santo</option>
+                    <option value="SP">São Paulo</option>
+                </optgroup>
+            </select>
+
+            <div>
+                <label for="idesp">Esportes</label>
+                <!--Criamos um input de texto permitindo a digitação, e estamos usando atributo "list" para pegar o id do DATALIST e ter seus dados de referência-->
+                <input type="text" name="esp" id="idesp" list="listesp">
+                <!--O DATALIST fará aparecer as opções contidas nele como sugestão e não como obrigações de escolha como é no caso do select-->
+                <!--É criado uma id para o DATALIST para ele poder ser usado dentro do input de texto com o atributo list-->
+                <datalist id="listesp">
+                    <option value="Natação"></option>
+                    <option value="Futebol"></option>
+                    <option value="Tênis"></option>
+                </datalist>
+            </div>
+        </div>
+    </form>
+    
+</body>
+</html>
